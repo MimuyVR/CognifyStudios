@@ -1,0 +1,76 @@
+/* ---- Basics ---- */
+body{
+  margin:0;
+  height:100vh;
+  background:url("images/background.jpg") center/cover no-repeat fixed;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:#111;
+  overflow:hidden;
+}
+
+/* ---- Boot Screen ---- */
+#boot-screen{
+  position:fixed;inset:0;
+  background:linear-gradient(135deg,#e7ebf2 0%,#cfd5dd 100%);
+  display:flex;align-items:center;justify-content:center;
+  z-index:10;
+  animation:fadeOut 1s 2.8s forwards;
+}
+.boot-logo{text-align:center;}
+.boot-logo h1{margin:0;font-weight:600;font-size:2rem;color:#007aff;}
+.boot-loader{margin:16px auto;width:120px;height:6px;border-radius:3px;
+  overflow:hidden;background:rgba(0,0,0,0.15);position:relative;}
+.boot-loader::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,#007aff,#8ec5ff,#007aff);
+  animation:loadBar 2s linear infinite;}
+@keyframes loadBar{from{left:-100%;}to{left:100%;}}
+@keyframes fadeOut{to{opacity:0;visibility:hidden;}}
+
+/* ---- Desktop / Icons ---- */
+#desktop{position:relative;z-index:1;padding:24px;display:flex;flex-direction:column;}
+.icon{text-align:center;width:90px;margin:20px;cursor:pointer;transition:transform .2s,filter .2s;}
+.icon:hover{transform:translateY(-5px);filter:brightness(1.2);}
+.icon-bg{border-radius:18px;padding:10px;border:1px solid rgba(255,255,255,0.3);
+  background:rgba(255,255,255,0.25);box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  transition:background .25s ease;}
+.icon-bg.glass{backdrop-filter:blur(18px) saturate(180%);}
+.icon-bg:hover{background:rgba(255,255,255,0.35);}
+.icon span{display:block;margin-top:8px;font-size:.9rem;}
+
+/* ---- Windows ---- */
+.window{
+  position:absolute;
+  top:120px;left:160px;
+  width:400px;min-width:260px;min-height:120px;
+  resize:both;                /*  ✅  make resizable  */
+  overflow:auto;
+  border-radius:12px;
+  background:rgba(255,255,255,0.45);
+  border:1px solid rgba(255,255,255,0.5);
+  box-shadow:0 16px 32px rgba(0,0,0,0.18);
+  backdrop-filter:blur(40px) saturate(180%);
+  transition:opacity .25s ease;
+  opacity:0;pointer-events:none;
+  z-index:1;
+}
+.window.visible{opacity:1;pointer-events:auto;}
+.window-header{
+  background:rgba(255,255,255,0.5);
+  display:flex;justify-content:space-between;align-items:center;
+  padding:6px 10px;
+  border-bottom:1px solid rgba(255,255,255,0.4);
+  cursor:move;user-select:none;
+  font-weight:500;
+}
+.window-header button.close{
+  background:none;border:none;
+  font-size:20px;font-weight:bold;color:#444;
+  cursor:pointer;transition:color .2s;
+}
+.window-header button.close:hover{color:#e33;}
+.window-content{
+  padding:18px;
+  color:#111;font-size:.9rem;line-height:1.45;
+}
+.hidden{opacity:0;pointer-events:none;}
+.visible{opacity:1;pointer-events:auto;}

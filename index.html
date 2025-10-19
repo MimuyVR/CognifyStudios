@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Cognify Studios</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Boot Screen -->
+  <div id="boot-screen">
+    <div class="boot-logo">
+      <h1>Cognify Studios</h1>
+      <div class="boot-loader"></div>
+    </div>
+  </div>
+
+  <!-- Desktop Icons -->
+  <div id="desktop">
+
+    <div class="icon" data-window="credits">
+      <div class="icon-bg glass">
+        <img src="https://img.icons8.com/fluency/48/user-group-man-man--v1.png" alt="Credits" />
+      </div>
+      <span>Credits</span>
+    </div>
+
+    <div class="icon" data-window="tos">
+      <div class="icon-bg glass">
+        <img src="https://img.icons8.com/fluency/48/agreement.png" alt="Terms" />
+      </div>
+      <span>Terms</span>
+    </div>
+
+    <div class="icon" data-window="privacy">
+      <div class="icon-bg glass">
+        <img src="https://img.icons8.com/fluency/48/privacy.png" alt="Privacy" />
+      </div>
+      <span>Privacy</span>
+    </div>
+
+  </div>
+
+  <!-- Credits Window -->
+  <div id="credits" class="window hidden">
+    <div class="window-header">
+      <span>Credits</span>
+      <button class="close" data-close="credits">×</button>
+    </div>
+    <div class="window-content">
+    <p><strong>Cognify Studios</strong> — Developers, Artists, and Dreamers.</p>
+
+    <p><strong>Lead developers - Yeezus, Car, Bingus</p>
+        
+    <p><strong>Creative Director - Plorka</p>
+
+    <p><strong>Administration - None</p>
+
+    <p><strong>Moderation - Nerd, BambsBam.</p>
+    </div>
+  </div>
+
+  <!-- Terms of Service Window -->
+<div id="tos" class="window hidden">
+  <div class="window-header">
+    <span>Terms of Service</span>
+    <button class="close" data-close="tos">×</button>
+  </div>
+
+  <div class="window-content" style="max-height:65vh;overflow-y:auto;">
+    <h3>Cognify Studios Terms of Service</h3>
+    <p><em>Last updated: October 2025</em></p>
+
+    <p>Welcome to Cognify Studios. These Terms of Service (“Terms”) govern your use of our games, applications, and online features (“Services”). By installing or playing any Cognify Studios title you agree to be bound by these Terms and our Privacy Policy.</p>
+
+    <h4>1. Eligibility and Accounts</h4>
+    <p>To use our Services you must be at least 13 years old (or the minimum legal age in your region). Some games require a platform account (e.g., Meta) and may obtain limited profile information for authentication. You agree to provide accurate data and keep it secure.</p>
+
+    <h4>2. License to Use the Game</h4>
+    <p>Cognify Studios grants you a personal, revocable, non‑exclusive, non‑transferable license to install and use our games for entertainment purposes only. You may not reverse engineer, decompile, sell, or distribute any part of our games without written permission.</p>
+
+    <h4>3. Virtual Items and Purchases</h4>
+    <p>Our titles may allow you to earn or purchase virtual items or currency. All in‑game assets are managed through <em>Microsoft PlayFab</em>. PlayFab records items granted, earned, or purchased and returns them to your account across devices. Virtual items have no real‑world cash value and are licensed, not sold. Cognify Studios may modify or discontinue virtual items at any time without liability.</p>
+
+    <h4>4. Multiplayer and Online Use</h4>
+    <p>Real‑time network features use the <em>Photon Engine</em> service to connect players. By joining multiplayer sessions, you agree that your gameplay data and session information will be routed through Photon’s servers. Latency or service interruptions may occur; Cognify Studios is not responsible for Photon’s network operations or incidents beyond our control.</p>
+
+    <h4>5. Player Conduct</h4>
+    <ul>
+      <li>Behave respectfully toward fellow players and staff.</li>
+      <li>No harassment, cheating, hacking, or exploiting bugs.</li>
+      <li>No uploading or sharing of illegal or offensive content.</li>
+      <li>Do not use our Services for commercial promotion without consent.</li>
+    </ul>
+    <p>Cognify Studios reserves the right to limit or terminate accounts for behavior violating these rules.</p>
+
+    <h4>6. Data and Privacy</h4>
+    <p>Our data handling is described in our Privacy Policy. By using our games you agree that PlayFab and Photon may process your data on our behalf to perform storage and multiplayer functions. Cognify Studios is not liable for unauthorized access or breach occurring within those services.</p>
+
+    <h4>7. User‑Generated Content (if applicable)</h4>
+    <p>Some Services may permit you to share text, graphics, or other content (“User Content”). You retain ownership of your User Content but grant Cognify Studios a non‑exclusive, worldwide, royalty‑free license to display and use it within the game environment. You are responsible for the rights of any material you upload.</p>
+
+    <h4>8. Disclaimers</h4>
+    <p>Our Services are provided “as is.” Cognify Studios, its employees, partners (PlayFab and Photon), and affiliates make no warranties of uninterrupted availability or freedom from errors. Use of our Services is at your own risk. PlayFab and Photon are independent providers responsible for their platforms.</p>
+
+    <h4>9. Limitation of Liability</h4>
+    <p>To the maximum extent permitted by law, Cognify Studios is not liable for any indirect, incidental, special, or consequential losses arising from use of or inability to use our Services, including data loss through third‑party failures.</p>
+
+    <h4>10. Termination</h4>
+    <p>We may suspend or terminate access without notice if you breach these Terms or engage in conduct we deem harmful to the community or our intellectual property.</p>
+
+    <h4>11. Updates to These Terms</h4>
+    <p>We may update these Terms to reflect changes in services or legal requirements. Revised versions will be posted in‑game and on our website. Your continued use after an update constitutes acceptance of the new Terms.</p>
+
+    <h4>12. Contact Us</h4>
+    <p>Questions about these Terms may be directed to cognifystudios@gmail.com.</p>
+
+    <p><strong>Summary:</strong> You get to play our games; we run the services using PlayFab and Photon. Be respectful, observe fair use, and understand that third‑party providers run some systems outside our direct control.</p>
+  </div>
+</div>
+
+  <!-- Privacy Policy Window -->
+  <div id="privacy" class="window hidden">
+    <div class="window-header">
+      <span>Privacy Policy</span>
+      <button class="close" data-close="privacy">×</button>
+    </div>
+    <div class="window-content" style="max-height:65vh;overflow-y:auto;">
+      <h3>Cognify Studios Privacy Policy</h3>
+      <p><em>Last updated: October 2025</em></p>
+      <p>Your privacy and the security of your information are important to Cognify Studios (“we,” “our,” “us”). This Privacy Policy explains how we collect, use, and protect information in connection with our games, applications, and services (“Services”), including titles distributed through Meta Platforms and other authorized channels.</p>
+
+      <h4>1. Information We Collect</h4>
+      <p><strong>1.1 Account and Identity Information</strong><br>
+      We may receive limited account information from the platform (for example, Meta Profile ID or display name) to authenticate your session and save progress.</p>
+
+      <p><strong>1.2 Gameplay and Item Data (PlayFab)</strong><br>
+      We use <strong>Microsoft PlayFab</strong> to store and manage your progress, in‑game items, and transaction history. All item and progression data are stored securely on PlayFab’s systems, subject to their privacy and security controls.</p>
+
+      <p><strong>1.3 Multiplayer and Network Data (Photon)</strong><br>
+      For multiplayer functionality we use <strong>Photon Engine</strong>. Photon processes session IDs, real‑time network packets, and regional routing data to host and synchronize multiplayer gameplay.</p>
+
+      <p><strong>1.4 Diagnostic and Performance Data</strong><br>
+      PlayFab and Photon may collect anonymous diagnostic data such as crash logs or latency metrics.</p>
+
+      <h4>2. How We Use Information</h4>
+      <ul>
+        <li>Maintain player accounts and progression;</li>
+        <li>Grant, restore, and sync owned in‑game items;</li>
+        <li>Operate matchmaking and real‑time multiplayer;</li>
+        <li>Provide technical support and security;</li>
+        <li>Analyze trends to improve gameplay performance.</li>
+      </ul>
+      <p>We do <strong>not sell, rent, or trade</strong> your personal information.</p>
+
+      <h4>3. Data Storage and Processing</h4>
+      <table style="width:100%;border-collapse:collapse;margin:10px 0;">
+        <tr><th align="left">Purpose</th><th align="left">Provider</th><th align="left">Region/Ownership</th></tr>
+        <tr><td>Player data & inventory management</td><td><strong>Microsoft PlayFab</strong></td><td>Global (US/EU Azure)</td></tr>
+        <tr><td>Real‑time multiplayer networking</td><td><strong>Photon Engine (Exit Games GmbH)</strong></td><td>Global relay servers</td></tr>
+      </table>
+
+      <h4>4. Third‑Party Responsibility Disclaimer</h4>
+      <p>While we use trusted partners, portions of your data transit and reside on their servers. Cognify Studios is <strong>not responsible</strong> for any accidental data loss, breach, or unauthorized access occurring within PlayFab’s or Photon’s infrastructure. Should such an event occur, their privacy and security policies apply; we will cooperate and notify users if we receive verified incident information.</p>
+
+      <h4>5. Retention of Data</h4>
+      <p>Your progression and item data remain stored while your account is active or as required by law. PlayFab may archive inactive accounts per its retention policy.</p>
+
+      <h4>6. Your Choices and Rights</h4>
+      <p>You may request access, correction, or deletion of your user data. Because your gameplay data is hosted in PlayFab, we may redirect verified requests to their portal for completion.</p>
+
+      <h4>7. Children’s Privacy</h4>
+      <p>Our games are intended for players aged 13 and older. We do not knowingly collect personal information from younger individuals. Please contact us if you believe a child has submitted data.</p>
+
+      <h4>8. Security Practices</h4>
+      <ul>
+        <li>Encrypted (HTTPS/TLS) connections with PlayFab and Photon;</li>
+        <li>Limited internal access to user data under confidentiality agreements;</li>
+        <li>No payment or banking information processed directly by Cognify Studios.</li>
+      </ul>
+
+      <h4>9. Changes to This Policy</h4>
+      <p>We may update this Privacy Policy periodically. Revisions appear inside our games and on our website, effective upon posting.</p>
+
+      <h4>10. Contact Us</h4>
+      <p><strong>Cognify Studios Privacy Team</strong><br>
+      📧 cognifystudios@gmail.com</p>
+
+      <p><em>Summary:</em> We use <strong>PlayFab</strong> for player‑item storage and <strong>Photon</strong> for multiplayer networking. Cognify Studios does not control those systems and cannot be held liable if a breach occurs within their infrastructure. We prioritize security, transparency, and user control over data.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
